@@ -1,0 +1,1 @@
+flag = "FAKEFLAG{THIS_IS_FAKE}"
